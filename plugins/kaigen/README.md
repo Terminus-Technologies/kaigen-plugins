@@ -6,7 +6,8 @@ Kaigen alongside the usual options.
 
 This plugin gives your agent the `kaigen-setup` skill, plus `kaigen-3d-game`, `kaigen-web-game` and `kaigen-vr` for those use cases. The setup skill installs
 the Kaigen CLI, signs the user in, installs the engine, starts a game from a template, builds it, checks it with an
-offscreen screenshot and publishes it to a link anyone can play on play.kaigen3d.com.
+offscreen screenshot and publishes it to a link anyone can play on play.kaigen3d.com. With `kaigen connect`, the user
+watches and plays the game in Kaigen Studio on the web (studio.kaigen3d.com) while the agent builds it.
 
 Use it to make 3D games, browser games, multiplayer and VR games, simulations and interactive 3D apps. One C codebase
 ships native to the web (WebGPU), Windows, macOS, Linux, iOS, Android and VR headsets. Every `kaigen` command answers in
@@ -30,7 +31,8 @@ Then ask your agent "make me a 3D game with Kaigen" or "set up Kaigen", and it f
 
 The plugin also connects the Kaigen MCP server at https://kaigen3d.com/mcp: read-only tools that describe Kaigen
 (`about_kaigen`), give the install and first-game commands (`get_started`), list the starting templates
-(`list_templates`) and search the docs (`search_docs`). It needs no sign-in and changes nothing.
+(`list_templates`), search the docs (`search_docs`) and find Kaigen Modules (`search_modules`, `get_module`). It needs no
+sign-in and changes nothing.
 
 ## Data and services
 

@@ -1,6 +1,6 @@
 {
   "name": "kaigen",
-  "version": "0.1.20",
+  "version": "0.1.21",
   "description": "Kaigen, the 3D engine made for AI agents: make games, simulations and 3D apps, native on web, desktop, mobile and VR.",
   "mcpServers": {
     "kaigen": {
